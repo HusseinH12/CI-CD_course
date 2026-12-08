@@ -6,9 +6,8 @@ jobs:
     steps:
       - name: check the existance of a file
         run: |
-          touch config.yml
           if [ -f config.yml ]; then
-            echo "::debug:: the file exists"
+            echo "::error:: the file exists"
           else
-            echo "::warning:: the file doesn't exist"
+            echo "::debug:: the file doesn't exist"
           fi
