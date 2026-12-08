@@ -6,6 +6,7 @@ jobs:
     steps:
       - name: check the existance of a file
         run: |
+          touch config.yml
           if [ -f config.yml ]; then
             echo "::debug:: the file exists"
           else
